@@ -1,0 +1,18 @@
+# Local tooling caches
+.tooling/
+.sandbox_home/
+
+# Flutter / Dart generated files
+.dart_tool/
+.packages
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+build/
+
+# Platform-specific build outputs
+android/.gradle/
+ios/Pods/
+
+# macOS metadata
+.DS_Store
